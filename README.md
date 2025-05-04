@@ -1,30 +1,28 @@
-# 📦 **Carous Leader Project Setup Guide**
+# 📦 Carous Leader Project Setup Guide
 
-This guide will help you set up and run the Carous Leader scraper project — whether you're on **macOS** or **Windows**.
+This guide helps you install and run the **Carous Leader scraper project** on **macOS** or **Windows** — smoothly.
 
 ---
 
-## 🖥️ **macOS Setup**
+## 🖥️ macOS Setup
 
-### 1️⃣ Install Python (if not installed)
-
-* Open Terminal and run:
-
-  ```bash
-  brew install python3
-  ```
-* Confirm installation:
-
-  ```bash
-  python3 --version
-  ```
-
-### 2️⃣ Clone or download project
+### 1️⃣ Clone or download the project
 
 ```bash
-cd ~/Projects
-git clone https://github.com/your-repo/carous-leader.git
+git clone https://github.com/CAROUS-LIMITED/carous-leader.git
 cd carous-leader
+```
+
+### 2️⃣ Check if Python is installed
+
+```bash
+python3 --version
+```
+
+If Python is **not installed**, run:
+
+```bash
+brew install python3
 ```
 
 ### 3️⃣ Create a virtual environment
@@ -51,28 +49,30 @@ CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 ### 6️⃣ Run the project
 
 ```bash
-bash run.sh
+python carous_leader.py
 ```
 
 ---
 
-## 🖥️ **Windows Setup**
+## 🖥️ Windows Setup
 
-### 1️⃣ Install Python (if not installed)
+### 1️⃣ Clone or download the project
 
-* Download and install Python: [https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/)
-* During install **ensure "Add Python to PATH" is checked**
-* Confirm installation:
+```bash
+git clone https://github.com/CAROUS-LIMITED/carous-leader.git
+cd carous-leader
+```
+
+### 2️⃣ Check if Python is installed
 
 ```bash
 python --version
 ```
 
-### 2️⃣ Open terminal and navigate to project folder
+If Python is **not installed**:
 
-```bash
-cd F:\projects\carous-leader
-```
+* Download & install 👉 [python.org/downloads/windows](https://www.python.org/downloads/windows/)
+* ✅ Ensure you tick **"Add Python to PATH"** during installation!
 
 ### 3️⃣ Create a virtual environment
 
@@ -103,22 +103,62 @@ bash run.sh
 
 ---
 
-✅ You are ready to scrape!
-
----
-
-## (Optional) Generate `.env` file automatically
-
-Run this command to auto-create the `.env` file:
+## ⚙️ (Optional) Auto-generate `.env` file
 
 ```bash
 # macOS
-echo "CHROME_PATH=\"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome\"" > .env
+echo 'CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"' > .env
 
 # Windows (Git Bash)
-echo "CHROME_PATH=\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"" > .env
+echo 'CHROME_PATH="C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"' > .env
 ```
 
-## (Optional) Auto-run script
+---
 
-If you want, I can provide a **run.sh** that auto-detects OS and launches correctly.
+✅ You’re ready to scrape!
+
+---
+
+## 🚀 Smart `run.sh` script
+
+This script auto-detects OS and launches Chrome correctly:
+
+```bash
+#!/bin/bash
+
+# Load .env if exists
+if [ -f .env ]; then
+  export $(grep -v '^#' .env | xargs)
+fi
+
+# Check OS
+OS="$(uname)"
+
+if [[ "$OS" == "Darwin" ]]; then
+  PYTHON=python3
+else
+  PYTHON=python
+fi
+
+# Check Python installed
+if ! command -v $PYTHON &> /dev/null; then
+  echo "Error: Python is not installed. Please install it first."
+  exit 1
+fi
+
+# Activate venv
+if [[ "$OS" == "Darwin" ]]; then
+  source .venv/bin/activate
+else
+  source .venv/Scripts/activate
+fi
+
+# Run project
+$PYTHON carous_leader.py
+```
+
+> ✅ Place this in `run.sh` and make executable on macOS:
+>
+> ```bash
+> chmod +x run.sh
+> ```
