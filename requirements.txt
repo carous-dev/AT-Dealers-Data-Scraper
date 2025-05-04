@@ -1,0 +1,7 @@
+selenium>=4.10.0
+selenium>=4.10.0
+selenium-stealth>=1.0.6
+pandas>=2.2.0
+dotenv>=0.9.9
+
+requests>=2.31.0        # For future HTTP calls or APIs

@@ -1,0 +1,7 @@
+.venv
+build
+ChromeRemote
+dist
+output
+__pycache__
+carous_leader.spec
