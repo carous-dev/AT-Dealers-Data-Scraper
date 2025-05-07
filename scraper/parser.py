@@ -187,7 +187,7 @@ def scrape_dealer_info(driver, dealer_url):
             if emails:
                 dealer_info["emails"] = emails
             else:
-                # logging.warning(f"No email found for dealer: {dealer_name}")
+                dealer_info["emails"] = ["N/A"]
 
             return dealer_info
         except NoSuchElementException as e:
