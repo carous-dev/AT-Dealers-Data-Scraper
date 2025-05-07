@@ -10,6 +10,7 @@ from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.options import Options
 from scraper.browser import connect_browser
+from scraper.codes import get_postcodes
 load_dotenv()
 
 def run_scraper(driver=None):
@@ -18,7 +19,10 @@ def run_scraper(driver=None):
         driver = connect_browser()
 
     try:
-        dealers = extract_dealer_info(driver)
+        codes = get_postcodes()
+        logging.info(f"Loaded {len(codes)} postcodes")
+        
+        dealers = extract_dealer_info(driver, codes)
         logging.info(f"Extracted {len(dealers)} dealers")
         save_to_csv(dealers)
         logging.info("\033[92mData saved successfully.\033[0m")

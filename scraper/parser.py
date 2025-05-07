@@ -8,6 +8,7 @@ from selenium.webdriver.common.by import By
 from selenium.common.exceptions import NoSuchElementException
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+import re
 
 # === Logging configuration with colors ===
 class ColoredFormatter(logging.Formatter):
@@ -41,12 +42,15 @@ def load_progress():
         return 1, 1  # Default start page and item number
     with open(PROGRESS_FILE, "r") as f:
         progress = json.load(f)
-        return progress.get("last_page", 1), progress.get("item_nu", 1)
+        return progress.get("last_code_nu"), progress.get("last_page", 1), progress.get("item_nu", 1)
 
 # Save progress to file
-def save_progress(page, item_nu):
+def save_progress(progress):
+    last_code_nu = progress.get("last_code_nu", 1)
+    page = progress.get("last_page", 1)
+    item_nu = progress.get("item_nu", 1)
     with open(PROGRESS_FILE, "w") as f:
-        json.dump({"last_page": page, "item_nu": item_nu}, f)
+        json.dump({"last_code_nu": last_code_nu, "last_page": page, "item_nu": item_nu}, f)
 
 # Save dealer info to CSV
 def save_to_csv(dealer, filename="output/dealers.csv"):
@@ -56,6 +60,7 @@ def save_to_csv(dealer, filename="output/dealers.csv"):
             "Name": dealer.get("name", ""),
             "Address": " ".join(dealer.get("address", "").splitlines()).replace(",", ""),
             "Phone": ", ".join(dealer.get("phone", [])),
+            "Emails": ", ".join(dealer.get("emails", [])),
             "Website": dealer.get("website", ""),
             "Powered by": dealer.get("powered_by", ""),
             "Rating": dealer.get("rating", ""),
@@ -70,10 +75,9 @@ def save_to_csv(dealer, filename="output/dealers.csv"):
 
         df.to_csv(filename, index=False, mode='a',
                   header=header,
-                  columns=["Name", "Address", "Phone", "Website", "Powered by",
+                  columns=["Name", "Address", "Phone", "Emails", "Website", "Powered by",
                            "Rating", "Total_cars", "Autotrader Profile"])
-
-
+        
 def is_cloudflare_challenge(driver):
     try:
         body_text = driver.find_element(By.TAG_NAME, "body").text
@@ -89,60 +93,67 @@ def is_cloudflare_challenge(driver):
         pass
     return False
 
-def extract_dealer_info(driver):
-    start_page = "https://www.autotrader.co.uk/cars/dealers/search?sort=with-retailer-reviews&advertising-locations=at_cars&forSale=on&toOrder=on&radius=1501&make=&model=&postcode=sl64by"
+def extract_dealer_info(driver, postcodes):
+    
+    for index, postcode in enumerate(postcodes):
+        last_code_nu, last_page, item_nu  = load_progress()
+        postcode = postcodes[last_code_nu - 1] if last_code_nu else postcode
 
-    driver.get(start_page)
-    WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
+        start_page = f"https://www.autotrader.co.uk/cars/dealers/search?sort=with-retailer-reviews&advertising-locations=at_cars&forSale=on&toOrder=on&radius=1501&make=&model=&postcode={postcode}"
 
-    if is_cloudflare_challenge(driver):
-        logging.warning("Cloudflare challenge detected. Please solve it in the browser.")
-        print("\033[92mIf CAPTCHA is visible, please solve it in browser.\033[0m")
-        input("\033[92mPress Enter after solving the CAPTCHA manually...\033[0m")
-        time.sleep(5)
+        driver.get(start_page)
+        WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
 
-    WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, "#content")))
-    time.sleep(6)
+        if is_cloudflare_challenge(driver):
+            logging.warning("Cloudflare challenge detected. Please solve it in the browser.")
+            print("\033[92mIf CAPTCHA is visible, please solve it in browser.\033[0m")
+            input("\033[92mPress Enter after solving the CAPTCHA manually...\033[0m")
+            time.sleep(5)
 
-    pagination_text = driver.find_element(By.XPATH, '//*[@id="content"]/div/article/div[2]/div[1]/div[1]/p').text
-    total_pages = int(pagination_text.split()[-1].replace(',', '')) + 1
-
-    last_page, item_nu = load_progress()
-    if last_page > total_pages:
-        logging.warning(f"Last page {last_page} exceeds total pages {total_pages}. Resetting to 1.")
-        last_page = 1
-
-    for page in range(last_page, total_pages + 1):
-        logging.info(f"Scraping page {page} of {total_pages}")
-        driver.get(f"{start_page}&page={page}")
         WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, "#content")))
         time.sleep(6)
 
-        dealer_urls = [element.get_attribute("href") for element in driver.find_elements(By.XPATH, '//*[@id="content"]/div/article/div[2]/ul/li/div/header/h3/a')]
-        logging.info(f"Found {len(dealer_urls)} dealers on page {page}")
+        pagination_text = driver.find_element(By.XPATH, '//*[@id="content"]/div/article/div[2]/div[1]/div[1]/p').text
+        total_pages = int(pagination_text.split()[-1].replace(',', '')) + 1
 
-        if not dealer_urls:
-            logging.warning(f"No dealer found on page {page}. Exiting.")
-            save_progress(1, 1)
-            exit(0)
+        last_code_nu, last_page, item_nu = load_progress()
+        if last_page > total_pages:
+            logging.warning(f"Last page {last_page} exceeds total pages {total_pages}. Resetting to 1.")
+            last_page = 1
 
-        for index in range(item_nu - 1, len(dealer_urls)):
-            try:
-                dealer_url = dealer_urls[index]
-                dealer_info = scrape_dealer_info(driver, dealer_url)
-                if dealer_info:
-                    save_to_csv(dealer_info)
-                item_nu = index + 1
-                save_progress(page, item_nu)
-                time.sleep(10)
-            except NoSuchElementException as e:
-                logging.error(f"Error extracting dealer info: {e}")
-                continue
+        for page in range(last_page, total_pages + 1):
+            logging.info(f"Scraping page {page} of {total_pages}")
+            driver.get(f"{start_page}&page={page}")
+            WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, "#content")))
+            time.sleep(6)
 
-        item_nu = 1
-        save_progress(page + 1, item_nu)
-        logging.info(f"Completed scraping page {page}.")
-        time.sleep(6)
+            dealer_urls = [element.get_attribute("href") for element in driver.find_elements(By.XPATH, '//*[@id="content"]/div/article/div[2]/ul/li/div/header/h3/a')]
+            logging.info(f"Found {len(dealer_urls)} dealers on page {page}")
+
+            if not dealer_urls:
+                logging.warning(f"No dealer found on page {page}. Exiting.")
+                save_progress(index, 1, 1)
+                exit(0)
+
+            for index in range(item_nu - 1, len(dealer_urls)):
+                try:
+                    dealer_url = dealer_urls[index]
+                    dealer_info = scrape_dealer_info(driver, dealer_url)
+                    # print(f"\033[92mScraped dealer info: {dealer_info}\033[0m")
+                    if dealer_info:
+                        save_to_csv(dealer_info)
+                    item_nu = index + 1
+                    save_progress({"last_page": page, "item_nu": item_nu})
+                    time.sleep(10)
+                except NoSuchElementException as e:
+                    logging.error(f"Error extracting dealer info: {e}")
+                    continue
+
+            item_nu = 1
+            save_progress({"last_page": page, "item_nu": item_nu})
+            logging.info(f"Completed scraping page {page}.")
+            time.sleep(6)
+    save_progress({"last_code_nu": last_code_nu})
 
 def scrape_dealer_info(driver, dealer_url):
     retries = 3
@@ -155,11 +166,13 @@ def scrape_dealer_info(driver, dealer_url):
 
             phone_elements = driver.find_elements(By.XPATH, '//*[@id="content"]/div[4]/div/div/div[3]/div[2]//a')
             phone_numbers = [phone.text for phone in phone_elements]
+            dealer_name = driver.find_element(By.XPATH, '//*[@id="content"]/div[3]/div[2]/nav/ol/li[last()]/span').text
 
             dealer_info = {
-                "name": driver.find_element(By.XPATH, '//*[@id="content"]/div[3]/div[2]/nav/ol/li[last()]/span').text,
+                "name": dealer_name,
                 "address": driver.find_element(By.XPATH, '//*[@id="content"]/div[4]/div/div/div[1]/ul').text,
                 "phone": phone_numbers,
+                "emails": [],
                 "website": driver.find_element(By.XPATH, '//*[@id="content"]/div[4]/div/div/div[3]/div[1]/a').get_attribute("href"),
                 "rating": driver.find_element(By.XPATH, '//*[@id="content"]/section[1]/div/div[2]/div[2]/div[2]/div/div[1]/p').text,
                 "total_cars": int(driver.find_element(By.XPATH, '//*[@id="content"]/section[1]/div/div[2]/div[4]/button').text.split()[1]),
@@ -167,8 +180,14 @@ def scrape_dealer_info(driver, dealer_url):
                 "autotrader_profile": dealer_url
             }
 
-            powered_by_text = check_website_powered_by(driver, dealer_info["website"])
+            powered_by_text, emails = check_website(driver, dealer_info["website"])
+            
             dealer_info["powered_by"] = powered_by_text
+
+            if emails:
+                dealer_info["emails"] = emails
+            else:
+                # logging.warning(f"No email found for dealer: {dealer_name}")
 
             return dealer_info
         except NoSuchElementException as e:
@@ -182,12 +201,14 @@ def scrape_dealer_info(driver, dealer_url):
     logging.error(f"Failed to scrape dealer info from {dealer_url} after 3 attempts")
     return None
 
-def check_website_powered_by(driver, url):
+def check_website(driver, url):
     if not url:
         logging.info("No URL provided for the dealer's website.")
         return "N/A"
 
     powered_by_text = "Unknown"
+    emails = []
+
     try:
         driver.get(url)
         WebDriverWait(driver, 15).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
@@ -242,6 +263,25 @@ def check_website_powered_by(driver, url):
         if powered_by_text == "Unknown" and ("Auto Trader" in page_text or "autotrader" in page_text):
             powered_by_text = "Possibly Powered by AutoTrader"
 
+        # Check for email address in the page text
+        emails = [word for word in page_text.split() if "@" in word and "." in word]
+        if not len(emails) > 1:
+            # search email address in google search results text
+            template = f'site:{url.split("//")[-1].split("/")[0].replace("www.", "")} email OR contact OR "reach us" OR "get in touch" OR "contact us"'
+            # print(f"\033[92mSearching for email address in Google: {template}\033[0m")
+            driver.get(f"https://www.google.com/search?q={template}")
+            WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
+            time.sleep(5)
+
+            page_text = driver.find_element(By.TAG_NAME, "body").text
+            # Check for email address in the page text
+            emails = re.findall(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}", page_text)
+            emails = list(set(emails))
+            # go back
+            driver.back()
+            WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
+            time.sleep(5)
+
     except Exception as e:
         logging.error(f"Error checking website platform at {url}: {e}")
 
@@ -254,4 +294,4 @@ def check_website_powered_by(driver, url):
             logging.warning(f"Could not navigate back: {e}")
 
     logging.info(f"'Powered by' text found: {powered_by_text}")
-    return powered_by_text
+    return [powered_by_text, emails]
