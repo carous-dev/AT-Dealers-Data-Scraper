@@ -2,13 +2,11 @@
 import logging
 import json
 import os
-import time
+import asyncio
 import pandas as pd
-from selenium.webdriver.common.by import By
-from selenium.common.exceptions import NoSuchElementException
-from selenium.webdriver.support.ui import WebDriverWait
-from selenium.webdriver.support import expected_conditions as EC
+from pyppeteer.page import Page
 import re
+from typing import Dict, List, Any, Tuple, Optional, cast
 
 # === Logging configuration with colors ===
 class ColoredFormatter(logging.Formatter):
@@ -93,27 +91,25 @@ def is_cloudflare_challenge(driver):
         pass
     return False
 
-def extract_dealer_info(driver, postcodes):
-    
+async def extract_dealer_info(page: Page, postcodes: List[str]):
     for index, postcode in enumerate(postcodes):
-        last_code_nu, last_page, item_nu  = load_progress()
+        last_code_nu, last_page, item_nu = load_progress()
         postcode = postcodes[last_code_nu - 1] if last_code_nu else postcode
 
         start_page = f"https://www.autotrader.co.uk/cars/dealers/search?sort=with-retailer-reviews&advertising-locations=at_cars&forSale=on&toOrder=on&radius=1501&make=&model=&postcode={postcode}"
 
-        driver.get(start_page)
-        WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
-
-        if is_cloudflare_challenge(driver):
+        await page.goto(start_page, {'waitUntil': 'networkidle0'})
+        
+        if await is_cloudflare_challenge(page):
             logging.warning("Cloudflare challenge detected. Please solve it in the browser.")
             print("\033[92mIf CAPTCHA is visible, please solve it in browser.\033[0m")
             input("\033[92mPress Enter after solving the CAPTCHA manually...\033[0m")
-            time.sleep(5)
+            await asyncio.sleep(5)
 
-        WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, "#content")))
-        time.sleep(6)
+        await page.waitForSelector('#content')
+        await asyncio.sleep(6)
 
-        pagination_text = driver.find_element(By.XPATH, '//*[@id="content"]/div/article/div[2]/div[1]/div[1]/p').text
+        pagination_text = await page.evaluate('() => document.querySelector("#content > div > article > div:nth-child(2) > div:nth-child(1) > div:nth-child(1) > p").innerText')
         total_pages = int(pagination_text.split()[-1].replace(',', '')) + 1
 
         last_code_nu, last_page, item_nu = load_progress()
@@ -121,66 +117,74 @@ def extract_dealer_info(driver, postcodes):
             logging.warning(f"Last page {last_page} exceeds total pages {total_pages}. Resetting to 1.")
             last_page = 1
 
-        for page in range(last_page, total_pages + 1):
-            logging.info(f"Scraping page {page} of {total_pages}")
-            driver.get(f"{start_page}&page={page}")
-            WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, "#content")))
-            time.sleep(6)
+        for page_num in range(last_page, total_pages + 1):
+            logging.info(f"Scraping page {page_num} of {total_pages}")
+            await page.goto(f"{start_page}&page={page_num}", {'waitUntil': 'networkidle0'})
+            await page.waitForSelector('#content')
+            await asyncio.sleep(6)
 
-            dealer_urls = [element.get_attribute("href") for element in driver.find_elements(By.XPATH, '//*[@id="content"]/div/article/div[2]/ul/li/div/header/h3/a')]
-            logging.info(f"Found {len(dealer_urls)} dealers on page {page}")
+            dealer_urls = await page.evaluate('''() => {
+                const links = document.querySelectorAll('#content > div > article > div:nth-child(2) > ul > li > div > header > h3 > a');
+                return Array.from(links, link => link.href);
+            }''')
+            logging.info(f"Found {len(dealer_urls)} dealers on page {page_num}")
 
             if not dealer_urls:
-                logging.warning(f"No dealer found on page {page}. Exiting.")
-                save_progress(index, 1, 1)
-                exit(0)
+                logging.warning(f"No dealer found on page {page_num}. Exiting.")
+                save_progress({"last_code_nu": index, "last_page": 1, "item_nu": 1})
+                return
 
-            for index in range(item_nu - 1, len(dealer_urls)):
+            for url_index in range(item_nu - 1, len(dealer_urls)):
                 try:
-                    dealer_url = dealer_urls[index]
-                    dealer_info = scrape_dealer_info(driver, dealer_url)
-                    # print(f"\033[92mScraped dealer info: {dealer_info}\033[0m")
+                    dealer_url = dealer_urls[url_index]
+                    dealer_info = await scrape_dealer_info(page, dealer_url)
                     if dealer_info:
                         save_to_csv(dealer_info)
-                    item_nu = index + 1
-                    save_progress({"last_page": page, "item_nu": item_nu})
-                    time.sleep(10)
-                except NoSuchElementException as e:
+                    item_nu = url_index + 1
+                    save_progress({"last_page": page_num, "item_nu": item_nu})
+                    await asyncio.sleep(10)
+                except Exception as e:
                     logging.error(f"Error extracting dealer info: {e}")
                     continue
 
             item_nu = 1
-            save_progress({"last_page": page, "item_nu": item_nu})
-            logging.info(f"Completed scraping page {page}.")
-            time.sleep(6)
+            save_progress({"last_page": page_num, "item_nu": item_nu})
+            logging.info(f"Completed scraping page {page_num}.")
+            await asyncio.sleep(6)
+            
     save_progress({"last_code_nu": last_code_nu})
 
-def scrape_dealer_info(driver, dealer_url):
+async def scrape_dealer_info(page: Page, dealer_url: str) -> Optional[Dict[str, Any]]:
     retries = 3
     while retries > 0:
         try:
             logging.info(f"Scraping dealer info from {dealer_url}")
-            driver.get(dealer_url)
-            WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.CSS_SELECTOR, "#content")))
-            time.sleep(6)
+            await page.goto(dealer_url, {'waitUntil': 'networkidle0'})
+            await page.waitForSelector('#content')
+            await asyncio.sleep(6)
 
-            phone_elements = driver.find_elements(By.XPATH, '//*[@id="content"]/div[4]/div/div/div[3]/div[2]//a')
-            phone_numbers = [phone.text for phone in phone_elements]
-            dealer_name = driver.find_element(By.XPATH, '//*[@id="content"]/div[3]/div[2]/nav/ol/li[last()]/span').text
+            phone_elements = await page.querySelectorAll('#content > div:nth-child(4) > div > div > div:nth-child(3) > div:nth-child(2) a')
+            phone_numbers = await asyncio.gather(*[element.evaluate('el => el.innerText') for element in phone_elements])
+            dealer_name = await page.evaluate('() => document.querySelector("#content > div:nth-child(3) > div:nth-child(2) > nav > ol > li:last-child > span").innerText')
+
+            address = await page.evaluate('() => document.querySelector("#content > div:nth-child(4) > div > div > div:nth-child(1) > ul").innerText')
+            website = await page.evaluate('() => document.querySelector("#content > div:nth-child(4) > div > div > div:nth-child(3) > div:nth-child(1) > a").href')
+            rating = await page.evaluate('() => document.querySelector("#content > section:nth-child(1) > div > div:nth-child(2) > div:nth-child(2) > div:nth-child(2) > div > div:nth-child(1) > p").innerText')
+            total_cars_text = await page.evaluate('() => document.querySelector("#content > section:nth-child(1) > div > div:nth-child(2) > div:nth-child(4) > button").innerText')
 
             dealer_info = {
                 "name": dealer_name,
-                "address": driver.find_element(By.XPATH, '//*[@id="content"]/div[4]/div/div/div[1]/ul').text,
+                "address": address,
                 "phone": phone_numbers,
                 "emails": [],
-                "website": driver.find_element(By.XPATH, '//*[@id="content"]/div[4]/div/div/div[3]/div[1]/a').get_attribute("href"),
-                "rating": driver.find_element(By.XPATH, '//*[@id="content"]/section[1]/div/div[2]/div[2]/div[2]/div/div[1]/p').text,
-                "total_cars": int(driver.find_element(By.XPATH, '//*[@id="content"]/section[1]/div/div[2]/div[4]/button').text.split()[1]),
+                "website": website,
+                "rating": rating,
+                "total_cars": int(total_cars_text.split()[1]),
                 "powered_by": "None",
                 "autotrader_profile": dealer_url
             }
 
-            powered_by_text, emails = check_website(driver, dealer_info["website"])
+            powered_by_text, emails = await check_website(page, dealer_info["website"])
             
             dealer_info["powered_by"] = powered_by_text
 
@@ -190,39 +194,41 @@ def scrape_dealer_info(driver, dealer_url):
                 dealer_info["emails"] = ["N/A"]
 
             return dealer_info
-        except NoSuchElementException as e:
-            logging.error(f"Error extracting dealer info: {e.msg}")
+        
         except Exception as e:
-            logging.error(f"Unexpected error: {e}")
+            logging.error(f"Error extracting dealer info: {str(e)}")
+        
         retries -= 1
         logging.info(f"Retrying... {retries} attempts left")
-        time.sleep(2)
+        await asyncio.sleep(2)
 
     logging.error(f"Failed to scrape dealer info from {dealer_url} after 3 attempts")
     return None
 
-def check_website(driver, url):
+async def check_website(page: Page, url: str) -> Tuple[str, List[str]]:
     if not url:
         logging.info("No URL provided for the dealer's website.")
-        return "N/A"
+        return "N/A", []
 
     powered_by_text = "Unknown"
     emails = []
 
     try:
-        driver.get(url)
-        WebDriverWait(driver, 15).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
-        time.sleep(3)
+        await page.goto(url, {'waitUntil': 'networkidle0'})
+        await asyncio.sleep(3)
 
-        def is_cf_challenge():
+        async def is_cf_challenge() -> bool:
             try:
-                body_text = driver.find_element(By.TAG_NAME, "body").text
-                title = driver.title.lower()
+                body_text = await page.evaluate('() => document.body.innerText')
+                title = await page.title()
+                title_lower = title.lower()
+
                 if "verify you are human" in body_text.lower():
                     return True
-                if "just a moment" in title or "checking your browser" in title:
+                if "just a moment" in title_lower or "checking your browser" in title_lower:
                     return True
-                challenge_elements = driver.find_elements(By.CSS_SELECTOR, "#cf-challenge-running, div[class*='challenge']")
+
+                challenge_elements = await page.querySelectorAll("#cf-challenge-running, div[class*='challenge']")
                 if challenge_elements:
                     return True
             except Exception:
@@ -233,31 +239,33 @@ def check_website(driver, url):
         max_wait_time = 120
         poll_interval = 5
 
-        while is_cf_challenge() and waited < max_wait_time:
+        while await is_cf_challenge() and waited < max_wait_time:
             logging.info("Cloudflare challenge detected. Waiting for it to clear automatically...")
-            time.sleep(poll_interval)
+            await asyncio.sleep(poll_interval)
             waited += poll_interval
 
         if waited >= max_wait_time:
             logging.warning("Cloudflare challenge did not clear automatically within timeout.")
             print("\033[92mIf CAPTCHA is visible, please solve it in browser.\033[0m")
             input("\033[92mPress Enter after solving the CAPTCHA manually...\033[0m")
-            time.sleep(5)
+            await asyncio.sleep(5)
 
-        page_text = driver.find_element(By.TAG_NAME, "body").text
+        page_text = await page.evaluate('() => document.body.innerText')
 
         try:
-            element = driver.find_element(By.CLASS_NAME, "powered__by--autotrader")
+            element = await page.querySelector('.powered__by--autotrader')
             if element:
                 powered_by_text = "Powered by AutoTrader"
-        except NoSuchElementException:
+        except Exception:
             pass
 
         if powered_by_text == "Unknown":
             try:
-                element = driver.find_element(By.XPATH, '//*[contains(text(), "Powered by")]')
-                powered_by_text = element.text.strip() if element else "Unknown"
-            except NoSuchElementException:
+                element = await page.evaluateHandle('() => document.evaluate("//*[contains(text(), \'Powered by\')]", document, null, XPathResult.FIRST_ORDERED_NODE_TYPE, null).singleNodeValue')
+                if element:
+                    powered_by_text = await page.evaluate('el => el.innerText', element)
+                    powered_by_text = powered_by_text.strip()
+            except Exception:
                 pass
 
         if powered_by_text == "Unknown" and ("Auto Trader" in page_text or "autotrader" in page_text):
@@ -268,30 +276,27 @@ def check_website(driver, url):
         if not len(emails) > 1:
             # search email address in google search results text
             template = f'site:{url.split("//")[-1].split("/")[0].replace("www.", "")} email OR contact OR "reach us" OR "get in touch" OR "contact us"'
-            # print(f"\033[92mSearching for email address in Google: {template}\033[0m")
-            driver.get(f"https://www.google.com/search?q={template}")
-            WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
-            time.sleep(5)
+            await page.goto(f"https://www.google.com/search?q={template}", {'waitUntil': 'networkidle0'})
+            await asyncio.sleep(5)
 
-            page_text = driver.find_element(By.TAG_NAME, "body").text
+            page_text = await page.evaluate('() => document.body.innerText')
             # Check for email address in the page text
             emails = re.findall(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}", page_text)
             emails = list(set(emails))
+            
             # go back
-            driver.back()
-            WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
-            time.sleep(5)
+            await page.goBack()
+            await asyncio.sleep(5)
 
     except Exception as e:
         logging.error(f"Error checking website platform at {url}: {e}")
 
     finally:
         try:
-            driver.back()
-            WebDriverWait(driver, 15).until(EC.presence_of_element_located((By.TAG_NAME, "body")))
-            time.sleep(2)
+            await page.goBack()
+            await asyncio.sleep(2)
         except Exception as e:
             logging.warning(f"Could not navigate back: {e}")
 
     logging.info(f"'Powered by' text found: {powered_by_text}")
-    return [powered_by_text, emails]
+    return powered_by_text, emails

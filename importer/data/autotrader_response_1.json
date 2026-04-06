@@ -1,0 +1,4819 @@
+[
+  {
+    "data": {
+      "searchResults": {
+        "intercept": null,
+        "listings": [
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202506093328472",
+            "title": "Nissan Qashqai",
+            "subTitle": "1.5 dCi n-tec 2WD Euro 4 5dr",
+            "attentionGrabber": "*CAR DOES NOT START* SPARES",
+            "price": "£350",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/e29880df6380442f8301ac748de72b3d.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/d5ed5c55d5174d3aa4ecaf4b51cdfb6d.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/61c5a8aab4e54df2832a13fd57b2bb6c.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/eeba8ecc0faf47e6bff378b6e3fde601.jpg"
+            ],
+            "numberOfImages": 35,
+            "priceIndicatorRating": "NOANALYSIS",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202506093328472?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "MILEAGE",
+                "displayText": "199,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2010 (60 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 1,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202506093328472",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Nissan",
+                "model": "Qashqai",
+                "vehicleCategory": "car",
+                "year": 2010,
+                "condition": "used",
+                "price": 350,
+                "searchVersionId": "1846837017029115904",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 1,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 35,
+                "hasFinance": false,
+                "priceIndicator": "NOANALYSIS",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202510207281450",
+            "title": "BMW X1",
+            "subTitle": "2.0 20d SE Steptronic xDrive Euro 5 5dr",
+            "attentionGrabber": "PART EX TO CLEAR+AUTO+SUNROOF",
+            "price": "£2,499",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/dba19a3d771b43228ac36b30e6cda5e5.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/07ab22aa235347978b1b7a2c26134f0f.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/dc02fc0897f14e2facd456b8d69cb9a3.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/22998ce526884a3d8ed7bd2a53f2928d.jpg"
+            ],
+            "numberOfImages": 30,
+            "priceIndicatorRating": "NOANALYSIS",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202510207281450?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "MILEAGE",
+                "displayText": "153,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2010 (10 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 2,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202510207281450",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "BMW",
+                "model": "X1",
+                "vehicleCategory": "car",
+                "year": 2010,
+                "condition": "used",
+                "price": 2499,
+                "searchVersionId": "1846836618858594304",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 2,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 30,
+                "hasFinance": false,
+                "priceIndicator": "NOANALYSIS",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202509015920359",
+            "title": "Ford Fiesta",
+            "subTitle": "1.6 Titanium 3dr",
+            "attentionGrabber": "SOLD",
+            "price": "£2,999",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/e7ccf63d22de414995f14f644e3ab956.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/e4b90a95c2c643df89874deccf0a4eff.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/c7c8caa09d914f25985ce760b9127cf9.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/bfd612444e9b48e4816a538526ec2111.jpg"
+            ],
+            "numberOfImages": 23,
+            "priceIndicatorRating": "NOANALYSIS",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202509015920359?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "MILEAGE",
+                "displayText": "59,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2009 (09 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 3,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202509015920359",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Ford",
+                "model": "Fiesta",
+                "vehicleCategory": "car",
+                "year": 2009,
+                "condition": "used",
+                "price": 2999,
+                "searchVersionId": "1846290401641627648",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 3,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 23,
+                "hasFinance": false,
+                "priceIndicator": "NOANALYSIS",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202506113411499",
+            "title": "Nissan Juke",
+            "subTitle": "1.6 Visia Euro 5 5dr",
+            "attentionGrabber": "1YEAR MOT+ULEZ+HPI+FULLHISTORY",
+            "price": "£3,470",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/75d46673a24c4fbea6d262236f4d5ab2.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/d32c0dbe54f24aa5bfb4f51ec8ba70ed.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/d17e54a9ac184dada121a6235dd2d273.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/3b71c5b2e18a48b4894d0f0ef4661369.jpg"
+            ],
+            "numberOfImages": 28,
+            "priceIndicatorRating": "GOOD",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202506113411499?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_GOOD",
+                "displayText": "Good price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "62,800 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2010 (60 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 4,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202506113411499",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Nissan",
+                "model": "Juke",
+                "vehicleCategory": "car",
+                "year": 2010,
+                "condition": "used",
+                "price": 3470,
+                "searchVersionId": "1846836690583289856",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 4,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 28,
+                "hasFinance": false,
+                "priceIndicator": "GOOD",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202508155463248",
+            "title": "Ford Fiesta",
+            "subTitle": "1.25 Style 3dr",
+            "attentionGrabber": "SOLD",
+            "price": "£3,999",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/5299a649402d493bb5e6feecb1a768c8.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/a2f8169cdfe546d598d656ea7b1d5fe3.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/40669bb1729942a885a018abc81307db.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/92376fc0483e43f99ec528b53d90ead3.jpg"
+            ],
+            "numberOfImages": 27,
+            "priceIndicatorRating": "GREAT",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202508155463248?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_GREAT",
+                "displayText": "Great price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "36,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2012 (12 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 5,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202508155463248",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Ford",
+                "model": "Fiesta",
+                "vehicleCategory": "car",
+                "year": 2012,
+                "condition": "used",
+                "price": 3999,
+                "searchVersionId": "1846828528216047616",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 5,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 27,
+                "hasFinance": true,
+                "priceIndicator": "GREAT",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202506263912747",
+            "title": "Hyundai ix35",
+            "subTitle": "1.6 GDi Style Euro 5 5dr",
+            "attentionGrabber": "SOLD",
+            "price": "£4,495",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/1ee57089435b41cdb3bf94200dacd101.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/9b28bdfeebb0492ea5064573401e294d.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/153bc4660f404fa68751fbeb05b8bd96.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/366eb691898f42eb82ff79413dbe23c9.jpg"
+            ],
+            "numberOfImages": 30,
+            "priceIndicatorRating": "GOOD",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202506263912747?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_GOOD",
+                "displayText": "Good price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "67,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2012 (62 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 6,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202506263912747",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Hyundai",
+                "model": "ix35",
+                "vehicleCategory": "car",
+                "year": 2012,
+                "condition": "used",
+                "price": 4495,
+                "searchVersionId": "1846828203493031936",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 6,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 30,
+                "hasFinance": true,
+                "priceIndicator": "GOOD",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202508015031108",
+            "title": "Renault Kadjar",
+            "subTitle": "1.3 TCe Dynamique Nav Euro 6 (s/s) 5dr",
+            "attentionGrabber": "SOLD",
+            "price": "£4,999",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/99d5e97147524de2bff4114069384c5d.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/e090cf87c2444e7da36fac9892846189.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/5bfc7f27334c4633b54e34d91d262560.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/20f824c87bad4d21a401a965911468e0.jpg"
+            ],
+            "numberOfImages": 33,
+            "priceIndicatorRating": "LOW",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202508015031108?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_LOW",
+                "displayText": "Lower price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "99,890 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2018 (68 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 7,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202508015031108",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Renault",
+                "model": "Kadjar",
+                "vehicleCategory": "car",
+                "year": 2018,
+                "condition": "used",
+                "price": 4999,
+                "searchVersionId": "1846824056586764288",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 7,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 33,
+                "hasFinance": true,
+                "priceIndicator": "LOW",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202507014052257",
+            "title": "Kia Sportage",
+            "subTitle": "1.6 GDi EcoDynamics 1 2WD Euro 5 (s/s) 5dr",
+            "attentionGrabber": "2OWNERS+FSH+ULEZ+HPI+2KEYS",
+            "price": "£5,375",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/64ba00b47ae045dcad81b3f273a4f698.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/06904e93faac4d3296ec66a09af10ba1.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/c3652449cdf547309a57d72edb1d7253.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/cf18210cd55f4f5ca86b1c1dcfecdc85.jpg"
+            ],
+            "numberOfImages": 30,
+            "priceIndicatorRating": "HIGH",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202507014052257?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_HIGH",
+                "displayText": "Higher price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "69,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2013 (13 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 8,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202507014052257",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Kia",
+                "model": "Sportage",
+                "vehicleCategory": "car",
+                "year": 2013,
+                "condition": "used",
+                "price": 5375,
+                "searchVersionId": "1846860777566240768",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 8,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 30,
+                "hasFinance": true,
+                "priceIndicator": "HIGH",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202506263912978",
+            "title": "Nissan Juke",
+            "subTitle": "1.2 DIG-T Acenta Premium Manual 6Spd Euro 5 (s/s) 5dr",
+            "attentionGrabber": "SOLD",
+            "price": "£5,495",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/59a2e7c562f14004a9a1360fccd84643.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/8b63732155f94ecb8f50747b3cd8c29c.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/71dbbb9939ee4806bd5e5fa52da690be.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/a64aaa9818f24195a66812f21008aaec.jpg"
+            ],
+            "numberOfImages": 35,
+            "priceIndicatorRating": "LOW",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202506263912978?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_LOW",
+                "displayText": "Lower price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "49,900 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2015 (15 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 9,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202506263912978",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Nissan",
+                "model": "Juke",
+                "vehicleCategory": "car",
+                "year": 2015,
+                "condition": "used",
+                "price": 5495,
+                "searchVersionId": "1846828460283002880",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 9,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 35,
+                "hasFinance": true,
+                "priceIndicator": "LOW",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202503049716650",
+            "title": "Vauxhall Mokka X",
+            "subTitle": "1.6i Design Nav Euro 6 (s/s) 5dr",
+            "attentionGrabber": "SOLD",
+            "price": "£5,495",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/2a4e7d764fbc42d7a6fa61e3c0cbaa7b.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/0bf096a5db354b8b9833f0c050c80443.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/d3b56541481f45da945d0fb00a0e5886.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/beba191cf09c4b93a639f41068c069e5.jpg"
+            ],
+            "numberOfImages": 26,
+            "priceIndicatorRating": "LOW",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202503049716650?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_LOW",
+                "displayText": "Lower price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "79,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2017 (66 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 10,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202503049716650",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Vauxhall",
+                "model": "Mokka X",
+                "vehicleCategory": "car",
+                "year": 2017,
+                "condition": "used",
+                "price": 5495,
+                "searchVersionId": "1846827839473582080",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 10,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 26,
+                "hasFinance": true,
+                "priceIndicator": "LOW",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202509196463782",
+            "title": "Volkswagen Golf",
+            "subTitle": "1.2 TSI BlueMotion Tech S Euro 5 (s/s) 5dr",
+            "attentionGrabber": "FULL SERVICE HISTORY+LONG MOT",
+            "price": "£5,499",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/a8bcb94d32334b94bff4b6beb19a4c94.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/49985c6e6e554812917d2cc3b5f56c6e.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/32bf577e16ee48a28dcd91c5cdba8eb8.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/8c4a925087eb442797b0b070a3202af7.jpg"
+            ],
+            "numberOfImages": 32,
+            "priceIndicatorRating": "FAIR",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202509196463782?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_FAIR",
+                "displayText": "Fair price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "87,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2013 (63 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 11,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202509196463782",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Volkswagen",
+                "model": "Golf",
+                "vehicleCategory": "car",
+                "year": 2013,
+                "condition": "used",
+                "price": 5499,
+                "searchVersionId": "1846835621330419712",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 11,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 32,
+                "hasFinance": true,
+                "priceIndicator": "FAIR",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202507154514489",
+            "title": "Volkswagen Golf",
+            "subTitle": "1.2 TSI BlueMotion Tech S Euro 5 (s/s) 5dr",
+            "attentionGrabber": "2OWNER+1YEAR MOT+HPI+ULEZ+2KEY",
+            "price": "£5,795",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/ea2f485339de406eac20a6d0bad877e4.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/85a6ddec50d54f15a8f0871c2853ef7f.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/7626500f22ee48f1907c1387b0223fbd.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/5c8ade9354b7412e95b1ef2c260347e1.jpg"
+            ],
+            "numberOfImages": 33,
+            "priceIndicatorRating": "FAIR",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202507154514489?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_FAIR",
+                "displayText": "Fair price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "79,900 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2013 (62 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 12,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202507154514489",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Volkswagen",
+                "model": "Golf",
+                "vehicleCategory": "car",
+                "year": 2013,
+                "condition": "used",
+                "price": 5795,
+                "searchVersionId": "1846836061140942848",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 12,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 33,
+                "hasFinance": true,
+                "priceIndicator": "FAIR",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202506263912462",
+            "title": "Ford Focus",
+            "subTitle": "1.6 Zetec Powershift Euro 5 5dr",
+            "attentionGrabber": "SOLD",
+            "price": "£5,795",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/288ad6ffe5a64f0fba54a4a6619814df.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/01629d0403ae43ef86c05ada6631d04f.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/eb54e64a30464b56ba5c7fa1c1435695.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/65eb746b4b7f4d8bbf811f72942a51e1.jpg"
+            ],
+            "numberOfImages": 29,
+            "priceIndicatorRating": "LOW",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202506263912462?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_LOW",
+                "displayText": "Lower price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "49,600 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2013 (63 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 13,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202506263912462",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Ford",
+                "model": "Focus",
+                "vehicleCategory": "car",
+                "year": 2013,
+                "condition": "used",
+                "price": 5795,
+                "searchVersionId": "1846827886147796992",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 13,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 29,
+                "hasFinance": true,
+                "priceIndicator": "LOW",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202509276692207",
+            "title": "Nissan Qashqai",
+            "subTitle": "1.2 DIG-T Acenta Premium 2WD Euro 5 (s/s) 5dr",
+            "attentionGrabber": "1OWNER+HPI+ULEZ+FSH+2KEYS+SPEC",
+            "price": "£5,995",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/7db76528eb1f40e7a36226b10ec90234.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/d1297f61903546e78f9d23624b7cbde0.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/13beb7856f484f5e9f7a989f31960276.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/169047d1f2b042a1b2f8135b547760d7.jpg"
+            ],
+            "numberOfImages": 33,
+            "priceIndicatorRating": "GOOD",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202509276692207?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_GOOD",
+                "displayText": "Good price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "59,005 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2014 (14 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 14,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202509276692207",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Nissan",
+                "model": "Qashqai",
+                "vehicleCategory": "car",
+                "year": 2014,
+                "condition": "used",
+                "price": 5995,
+                "searchVersionId": "1846836135340277762",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 14,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 33,
+                "hasFinance": true,
+                "priceIndicator": "GOOD",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202509306764673",
+            "title": "Volkswagen Golf",
+            "subTitle": "1.4 TSI BlueMotion Tech SE Euro 5 (s/s) 5dr",
+            "attentionGrabber": "1OWNER+NEW CAMBELT+HPI+ULEZ",
+            "price": "£6,495",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/e1cc3f8830254aeebe96176af755cc7a.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/1818371148a34a0f8299cf07c0d0c51a.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/964cada4a8104476bdac46c1b7765cd7.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/f3f0f78b69a64ff58f78c32879dfc31f.jpg"
+            ],
+            "numberOfImages": 32,
+            "priceIndicatorRating": "FAIR",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202509306764673?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_FAIR",
+                "displayText": "Fair price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "78,886 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2013 (63 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 15,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202509306764673",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Volkswagen",
+                "model": "Golf",
+                "vehicleCategory": "car",
+                "year": 2013,
+                "condition": "used",
+                "price": 6495,
+                "searchVersionId": "1846837004005801984",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 15,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 32,
+                "hasFinance": true,
+                "priceIndicator": "FAIR",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202506173608208",
+            "title": "Kia Sportage",
+            "subTitle": "1.6 GDi 2 Euro 6 (s/s) 5dr",
+            "attentionGrabber": "SOLD",
+            "price": "£6,495",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/a88496acc07944a78f138baf4900b585.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/b4553696f8cd40d78ad35dcc3bd7a8a3.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/6d6f9970dd894eacad8da5716d1df420.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/3db4d70c43d6400582b5081446cec01f.jpg"
+            ],
+            "numberOfImages": 34,
+            "priceIndicatorRating": "LOW",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202506173608208?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_LOW",
+                "displayText": "Lower price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "85,000 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2016 (66 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 16,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202506173608208",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Kia",
+                "model": "Sportage",
+                "vehicleCategory": "car",
+                "year": 2016,
+                "condition": "used",
+                "price": 6495,
+                "searchVersionId": "1846829498129973248",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 16,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 34,
+                "hasFinance": true,
+                "priceIndicator": "LOW",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202510137114565",
+            "title": "Volkswagen Passat",
+            "subTitle": "3.2 FSI V6 SEL DSG 4Motion Euro 4 5dr",
+            "attentionGrabber": "R32 ENGINE+SPORT EXHAUST+HPI",
+            "price": "£6,499",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/1437661a29bf472a91d88f4559aba0f0.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/924e3c7d402f4a3c8a9cc33d32698de2.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/46df1f6a673c4aa291f65c010a2a81f8.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/57c886034ff047218397341f84ce4290.jpg"
+            ],
+            "numberOfImages": 30,
+            "priceIndicatorRating": "NOANALYSIS",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202510137114565?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "MILEAGE",
+                "displayText": "63,900 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2007 (57 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 17,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202510137114565",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Volkswagen",
+                "model": "Passat",
+                "vehicleCategory": "car",
+                "year": 2007,
+                "condition": "used",
+                "price": 6499,
+                "searchVersionId": "1846651254464315392",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 17,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 30,
+                "hasFinance": false,
+                "priceIndicator": "NOANALYSIS",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202510137112999",
+            "title": "Volkswagen Golf",
+            "subTitle": "1.2 TSI BlueMotion Tech S Euro 5 (s/s) 3dr",
+            "attentionGrabber": "1OWNER+1YEAR MOT+FSH+2KEYS+HPI",
+            "price": "£6,595",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/3c2136998bac46c2a590410dc1579e7d.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/adbbaf7f0fbe46aea86981bb27716833.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/2fc942301e4148448c87296b63e713e7.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/aaef3cc9df2e4d58a8c29b3c3c76e9a8.jpg"
+            ],
+            "numberOfImages": 29,
+            "priceIndicatorRating": "GREAT",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202510137112999?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_GREAT",
+                "displayText": "Great price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "63,005 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2014 (14 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 18,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202510137112999",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Volkswagen",
+                "model": "Golf",
+                "vehicleCategory": "car",
+                "year": 2014,
+                "condition": "used",
+                "price": 6595,
+                "searchVersionId": "1846824074468130816",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 18,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 29,
+                "hasFinance": false,
+                "priceIndicator": "GREAT",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202510016796664",
+            "title": "BMW 5 Series",
+            "subTitle": "2.0 520d SE Steptronic Euro 5 4dr",
+            "attentionGrabber": "1OWNER+IMMACULATE CONDITION",
+            "price": "£6,795",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/92003442e6c740b1a38e033497677742.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/3913678287134895a6381cd913206cf1.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/7b5b100ecda24a4cba0bff39a216d17a.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/ae36448caec24d10b774ecd6849b284a.jpg"
+            ],
+            "numberOfImages": 33,
+            "priceIndicatorRating": "FAIR",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202510016796664?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_FAIR",
+                "displayText": "Fair price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "64,807 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2010 (60 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 19,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202510016796664",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "BMW",
+                "model": "5 Series",
+                "vehicleCategory": "car",
+                "year": 2010,
+                "condition": "used",
+                "price": 6795,
+                "searchVersionId": "1846836268450709504",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 19,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 33,
+                "hasFinance": false,
+                "priceIndicator": "FAIR",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          },
+          {
+            "type": "DEALER_STOCK_LISTING",
+            "advertId": "202506163542878",
+            "title": "Ford Kuga",
+            "subTitle": "1.5T EcoBoost Zetec 2WD Euro 6 (s/s) 5dr",
+            "attentionGrabber": "SOLD",
+            "price": "£6,795",
+            "vehicleLocation": "Windsor (4 miles)",
+            "location": "Windsor",
+            "formattedDistance": "4 miles",
+            "discount": null,
+            "description": null,
+            "images": [
+              "https://m.atcdn.co.uk/a/media/{resize}/65f9b1e66f2040408b422ed32565d585.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/0069a2d1814c4d4c82174a880fe43a4e.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/f5d4cf52af6e4250a91364e8bc4a0945.jpg",
+              "https://m.atcdn.co.uk/a/media/{resize}/1d771513430044f9b9cf066c31c5b805.jpg"
+            ],
+            "numberOfImages": 34,
+            "priceIndicatorRating": "GOOD",
+            "rrp": null,
+            "manufacturerApproved": false,
+            "sellerName": "Car Genie",
+            "sellerType": "TRADE",
+            "dealerLink": "/dealers/berkshire/windsor/car-genie-10043473?channel=cars",
+            "dealerReview": {
+              "overallReviewRating": 4.8,
+              "numberOfReviews": 23,
+              "__typename": "BasicListingDealerReview"
+            },
+            "fpaLink": "/car-details/202506163542878?journey=DEALER_STOCK_LIST_JOURNEY&sort=price-asc&twcs=true&searchId=867deaca-102f-4e3e-9a13-4ec42030cdf1",
+            "hasDigitalRetailing": true,
+            "preReg": false,
+            "finance": null,
+            "badges": [
+              {
+                "type": "PI_GOOD",
+                "displayText": "Good price",
+                "__typename": "Badge"
+              },
+              {
+                "type": "MILEAGE",
+                "displayText": "65,300 miles",
+                "__typename": "Badge"
+              },
+              {
+                "type": "REGISTERED_YEAR",
+                "displayText": "2016 (16 reg)",
+                "__typename": "Badge"
+              }
+            ],
+            "position": 20,
+            "trackingContext": {
+              "retailerContext": {
+                "id": "10043473",
+                "__typename": "TrackingRetailerContext"
+              },
+              "advertContext": {
+                "id": "202506163542878",
+                "advertiserId": "10043473",
+                "advertiserType": "TRADE",
+                "make": "Ford",
+                "model": "Kuga",
+                "vehicleCategory": "car",
+                "year": 2016,
+                "condition": "used",
+                "price": 6795,
+                "searchVersionId": "1846824096706330624",
+                "__typename": "TrackingAdvertContext"
+              },
+              "card": {
+                "category": "ADVERT",
+                "subCategory": "DEALER_STOCK_LISTING",
+                "pageNumber": 1,
+                "position": 20,
+                "__typename": "TrackingCard"
+              },
+              "advertCardFeatures": {
+                "condition": "USED",
+                "numImages": 34,
+                "hasFinance": true,
+                "priceIndicator": "GOOD",
+                "isManufacturedApproved": false,
+                "isFranchiseApproved": false,
+                "__typename": "TrackingAdvertCardFeatures"
+              },
+              "distance": {
+                "distance": 4,
+                "distance_unit": null,
+                "__typename": "TrackingDistance"
+              },
+              "__typename": "TrackingContext"
+            },
+            "__typename": "SearchListing"
+          }
+        ],
+        "page": {
+          "number": 1,
+          "count": 3,
+          "results": {
+            "count": 60,
+            "__typename": "SearchResultsPageResults"
+          },
+          "__typename": "SearchResultsPage"
+        },
+        "searchInfo": {
+          "isForFinanceSearch": false,
+          "leasingSummary": null,
+          "__typename": "SearchInfo"
+        },
+        "trackingContext": {
+          "searchId": "867deaca-102f-4e3e-9a13-4ec42030cdf1",
+          "__typename": "SearchResultsTrackingContext"
+        },
+        "__typename": "SearchResults"
+      }
+    }
+  },
+  {
+    "data": {
+      "searchResults": {
+        "sortBy": {
+          "selected": "price_asc",
+          "options": [
+            {
+              "name": "Relevance",
+              "value": "relevance",
+              "descriptionTooltipText": "Ads may appear higher in results based on popularity, quality and paid-for visibility.",
+              "__typename": "SortByOptions"
+            },
+            {
+              "name": "Price (low to high)",
+              "value": "price_asc",
+              "descriptionTooltipText": "Ads may appear higher in results based on popularity, quality and paid-for visibility.",
+              "__typename": "SortByOptions"
+            },
+            {
+              "name": "Price (high to low)",
+              "value": "price_desc",
+              "descriptionTooltipText": "Ads may appear higher in results based on popularity, quality and paid-for visibility.",
+              "__typename": "SortByOptions"
+            },
+            {
+              "name": "Distance",
+              "value": "distance",
+              "descriptionTooltipText": "Ads may appear higher in results based on popularity, quality and paid-for visibility.",
+              "__typename": "SortByOptions"
+            },
+            {
+              "name": "Mileage",
+              "value": "mileage",
+              "descriptionTooltipText": "Ads may appear higher in results based on popularity, quality and paid-for visibility.",
+              "__typename": "SortByOptions"
+            },
+            {
+              "name": "Age (newest)",
+              "value": "year_dsc",
+              "descriptionTooltipText": "Ads may appear higher in results based on popularity, quality and paid-for visibility.",
+              "__typename": "SortByOptions"
+            },
+            {
+              "name": "Age (oldest)",
+              "value": "year_asc",
+              "descriptionTooltipText": "Ads may appear higher in results based on popularity, quality and paid-for visibility.",
+              "__typename": "SortByOptions"
+            },
+            {
+              "name": "Most recent",
+              "value": "most_recent",
+              "descriptionTooltipText": "Ads may appear higher in results based on popularity, quality and paid-for visibility.",
+              "__typename": "SortByOptions"
+            }
+          ],
+          "__typename": "SortBy"
+        },
+        "facets": [
+          {
+            "facet": "acceleration_values",
+            "filters": [
+              {
+                "filter": "acceleration_values",
+                "options": [
+                  {
+                    "label": "0-4 seconds",
+                    "value": "TO_4",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "4-6 seconds",
+                    "value": "4_TO_6",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "6-8 seconds",
+                    "value": "6_TO_8",
+                    "count": 10,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "8-10 seconds",
+                    "value": "8_TO_10",
+                    "count": 21,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "10-12 seconds",
+                    "value": "10_TO_12",
+                    "count": 21,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "12+ seconds",
+                    "value": "OVER_12",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "aggregated_trim",
+            "filters": [
+              {
+                "filter": "aggregated_trim",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "annual_tax_values",
+            "filters": [
+              {
+                "filter": "annual_tax_values",
+                "options": [
+                  {
+                    "label": "Up to £35",
+                    "value": "TO_35",
+                    "count": 13,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to £200",
+                    "value": "TO_200",
+                    "count": 44,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to £300",
+                    "value": "TO_300",
+                    "count": 55,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to £400",
+                    "value": "TO_400",
+                    "count": 56,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£400+",
+                    "value": "OVER_400",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "battery_charge_time_values",
+            "filters": [
+              {
+                "filter": "battery_charge_time_values",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "battery_quick_charge_time_values",
+            "filters": [
+              {
+                "filter": "battery_quick_charge_time_values",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "battery_range_values",
+            "filters": [
+              {
+                "filter": "battery_range_values",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "body_type",
+            "filters": [
+              {
+                "filter": "body_type",
+                "options": [
+                  {
+                    "label": "Coupe",
+                    "value": "Coupe",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Estate",
+                    "value": "Estate",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Hatchback",
+                    "value": "Hatchback",
+                    "count": 20,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Saloon",
+                    "value": "Saloon",
+                    "count": 8,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "SUV",
+                    "value": "SUV",
+                    "count": 25,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "boot_size_values",
+            "filters": [
+              {
+                "filter": "boot_size_values",
+                "options": [
+                  {
+                    "label": "0-300 litres",
+                    "value": "Small",
+                    "count": 4,
+                    "description": "Up to 3 suitcases",
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "301-500 litres",
+                    "value": "Medium",
+                    "count": 31,
+                    "description": "3 to 5 suitcases",
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "500+ litres",
+                    "value": "Large",
+                    "count": 22,
+                    "description": "More than 5 suitcases",
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "category_tag",
+            "filters": [
+              {
+                "filter": "category_tag",
+                "options": [
+                  {
+                    "label": "Big boots",
+                    "value": "bigboot",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Cars for big families",
+                    "value": "big_family",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Cheaper insurance",
+                    "value": "cheap_to_insure",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Luxury",
+                    "value": "luxury",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Small cars",
+                    "value": "smallcar",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Small SUVs",
+                    "value": "smallsuv",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "co2_emission_values",
+            "filters": [
+              {
+                "filter": "co2_emission_values",
+                "options": [
+                  {
+                    "label": "Up to 110 g / km CO2",
+                    "value": "TO_110",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to 120 g / km CO2",
+                    "value": "TO_120",
+                    "count": 17,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to 130 g / km CO2",
+                    "value": "TO_130",
+                    "count": 28,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to 140 g / km CO2",
+                    "value": "TO_140",
+                    "count": 38,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to 150 g / km CO2",
+                    "value": "TO_150",
+                    "count": 45,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to 165 g / km CO2",
+                    "value": "TO_165",
+                    "count": 50,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to 200 g / km CO2",
+                    "value": "TO_200",
+                    "count": 51,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to 225 g / km CO2",
+                    "value": "TO_225",
+                    "count": 52,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to 255 g / km CO2",
+                    "value": "TO_255",
+                    "count": 58,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "255 g / km +",
+                    "value": "OVER_255",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "colour",
+            "filters": [
+              {
+                "filter": "colour",
+                "options": [
+                  {
+                    "label": "Black",
+                    "value": "Black",
+                    "count": 22,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Blue",
+                    "value": "Blue",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Grey",
+                    "value": "Grey",
+                    "count": 11,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "White",
+                    "value": "White",
+                    "count": 13,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Silver",
+                    "value": "Silver",
+                    "count": 8,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Red",
+                    "value": "Red",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Green",
+                    "value": "Green",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "digital_retailing",
+            "filters": [
+              {
+                "filter": "capability",
+                "options": [
+                  {
+                    "label": "Start online with the option to finance, part exchange and reserve",
+                    "value": "DIGITAL_RETAILING",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "distance",
+            "filters": [
+              {
+                "filter": "distance",
+                "options": [
+                  {
+                    "label": "Within 1 mile",
+                    "value": "1",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 5 miles",
+                    "value": "5",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 10 miles",
+                    "value": "10",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 15 miles",
+                    "value": "15",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 20 miles",
+                    "value": "20",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 25 miles",
+                    "value": "25",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 30 miles",
+                    "value": "30",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 35 miles",
+                    "value": "35",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 40 miles",
+                    "value": "40",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 45 miles",
+                    "value": "45",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 50 miles",
+                    "value": "50",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 55 miles",
+                    "value": "55",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 60 miles",
+                    "value": "60",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 70 miles",
+                    "value": "70",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 80 miles",
+                    "value": "80",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 90 miles",
+                    "value": "90",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 100 miles",
+                    "value": "100",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Within 200 miles",
+                    "value": "200",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "doors_values",
+            "filters": [
+              {
+                "filter": "doors_values",
+                "options": [
+                  {
+                    "label": "2 doors",
+                    "value": "2",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "3 doors",
+                    "value": "3",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "4 doors",
+                    "value": "4",
+                    "count": 8,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "5 doors",
+                    "value": "5",
+                    "count": 45,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "drivetrain",
+            "filters": [
+              {
+                "filter": "drivetrain",
+                "options": [
+                  {
+                    "label": "Four Wheel Drive",
+                    "value": "Four Wheel Drive",
+                    "count": 13,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Front Wheel Drive",
+                    "value": "Front Wheel Drive",
+                    "count": 37,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Rear Wheel Drive",
+                    "value": "Rear Wheel Drive",
+                    "count": 10,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "engine_power",
+            "filters": [
+              {
+                "filter": "min_engine_power",
+                "options": [
+                  {
+                    "label": "50bhp",
+                    "value": "50",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "100bhp",
+                    "value": "100",
+                    "count": 55,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "150bhp",
+                    "value": "150",
+                    "count": 24,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "200bhp",
+                    "value": "200",
+                    "count": 11,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "250bhp",
+                    "value": "250",
+                    "count": 7,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "350bhp",
+                    "value": "350",
+                    "count": 6,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "450bhp",
+                    "value": "450",
+                    "count": 5,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "500bhp",
+                    "value": "500",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "550bhp",
+                    "value": "550",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              },
+              {
+                "filter": "max_engine_power",
+                "options": [
+                  {
+                    "label": "100bhp",
+                    "value": "100",
+                    "count": 5,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "150bhp",
+                    "value": "150",
+                    "count": 36,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "200bhp",
+                    "value": "200",
+                    "count": 49,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "250bhp",
+                    "value": "250",
+                    "count": 53,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "300bhp",
+                    "value": "300",
+                    "count": 54,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "400bhp",
+                    "value": "400",
+                    "count": 55,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "500bhp",
+                    "value": "500",
+                    "count": 58,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "550bhp",
+                    "value": "550",
+                    "count": 59,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "600bhp",
+                    "value": "600",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "engine_size",
+            "filters": [
+              {
+                "filter": "min_engine_size",
+                "options": [
+                  {
+                    "label": "1.2L",
+                    "value": "1.2",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "1.4L",
+                    "value": "1.4",
+                    "count": 45,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "1.6L",
+                    "value": "1.6",
+                    "count": 34,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "1.8L",
+                    "value": "1.8",
+                    "count": 26,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2.0L",
+                    "value": "2.0",
+                    "count": 25,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2.4L",
+                    "value": "2.4",
+                    "count": 8,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "3.0L",
+                    "value": "3.0",
+                    "count": 7,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "3.5L",
+                    "value": "3.5",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "4.0L",
+                    "value": "4.0",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "6.0L",
+                    "value": "6.0",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              },
+              {
+                "filter": "max_engine_size",
+                "options": [
+                  {
+                    "label": "1.2L",
+                    "value": "1.2",
+                    "count": 13,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "1.4L",
+                    "value": "1.4",
+                    "count": 22,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "1.6L",
+                    "value": "1.6",
+                    "count": 34,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "1.8L",
+                    "value": "1.8",
+                    "count": 35,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2.0L",
+                    "value": "2.0",
+                    "count": 52,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2.6L",
+                    "value": "2.6",
+                    "count": 53,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "3.0L",
+                    "value": "3.0",
+                    "count": 55,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "3.5L",
+                    "value": "3.5",
+                    "count": 56,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "4.0L",
+                    "value": "4.0",
+                    "count": 58,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "4.5L",
+                    "value": "4.5",
+                    "count": 59,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "6.5L",
+                    "value": "6.5",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "fuel_consumption_values",
+            "filters": [
+              {
+                "filter": "fuel_consumption_values",
+                "options": [
+                  {
+                    "label": "30+ mpg",
+                    "value": "OVER_30",
+                    "count": 53,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "40+ mpg",
+                    "value": "OVER_40",
+                    "count": 48,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "50+ mpg",
+                    "value": "OVER_50",
+                    "count": 31,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "60+ mpg",
+                    "value": "OVER_60",
+                    "count": 7,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "fuel_type",
+            "filters": [
+              {
+                "filter": "fuel_type",
+                "options": [
+                  {
+                    "label": "Petrol",
+                    "value": "Petrol",
+                    "count": 42,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Diesel",
+                    "value": "Diesel",
+                    "count": 18,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [
+                  {
+                    "label": "hybridOptions",
+                    "values": [
+                      "Petrol Plug-in Hybrid",
+                      "Diesel Plug-in Hybrid",
+                      "Petrol Hybrid",
+                      "Diesel Hybrid"
+                    ],
+                    "__typename": "FilterSection"
+                  }
+                ],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "insurance_group",
+            "filters": [
+              {
+                "filter": "insurance_group",
+                "options": [
+                  {
+                    "label": "Up to group 5",
+                    "value": "05U",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to group 10",
+                    "value": "10U",
+                    "count": 7,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to group 20",
+                    "value": "20U",
+                    "count": 35,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to group 30",
+                    "value": "30U",
+                    "count": 41,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to group 40",
+                    "value": "40U",
+                    "count": 52,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Up to group 50",
+                    "value": "50U",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "is_manufacturer_approved",
+            "filters": [
+              {
+                "filter": "is_manufacturer_approved",
+                "options": [
+                  {
+                    "label": "Only show manufacturer approved cars",
+                    "value": "true",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "is_writeoff",
+            "filters": [
+              {
+                "filter": "is_writeoff",
+                "options": [
+                  {
+                    "label": "Exclude",
+                    "value": "exclude",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": true,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "make",
+            "filters": [
+              {
+                "filter": "make",
+                "options": [
+                  {
+                    "label": "Audi",
+                    "value": "Audi",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "BMW",
+                    "value": "BMW",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Ford",
+                    "value": "Ford",
+                    "count": 5,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Honda",
+                    "value": "Honda",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Hyundai",
+                    "value": "Hyundai",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Kia",
+                    "value": "Kia",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Land Rover",
+                    "value": "Land Rover",
+                    "count": 6,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Mercedes-Benz",
+                    "value": "Mercedes-Benz",
+                    "count": 9,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Nissan",
+                    "value": "Nissan",
+                    "count": 9,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Renault",
+                    "value": "Renault",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Skoda",
+                    "value": "Skoda",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Vauxhall",
+                    "value": "Vauxhall",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Volkswagen",
+                    "value": "Volkswagen",
+                    "count": 17,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "mileage",
+            "filters": [
+              {
+                "filter": "min_mileage",
+                "options": [
+                  {
+                    "label": "15,000 miles",
+                    "value": "15000",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "30,000 miles",
+                    "value": "30000",
+                    "count": 59,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "35,000 miles",
+                    "value": "35000",
+                    "count": 58,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "40,000 miles",
+                    "value": "40000",
+                    "count": 55,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "45,000 miles",
+                    "value": "45000",
+                    "count": 54,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "50,000 miles",
+                    "value": "50000",
+                    "count": 50,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "60,000 miles",
+                    "value": "60000",
+                    "count": 39,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "70,000 miles",
+                    "value": "70000",
+                    "count": 25,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "80,000 miles",
+                    "value": "80000",
+                    "count": 22,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "90,000 miles",
+                    "value": "90000",
+                    "count": 14,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "100,000 miles",
+                    "value": "100000",
+                    "count": 7,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "125,000 miles",
+                    "value": "125000",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "150,000 miles",
+                    "value": "150000",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              },
+              {
+                "filter": "max_mileage",
+                "options": [
+                  {
+                    "label": "20,000 miles",
+                    "value": "20000",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "35,000 miles",
+                    "value": "35000",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "40,000 miles",
+                    "value": "40000",
+                    "count": 5,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "45,000 miles",
+                    "value": "45000",
+                    "count": 6,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "50,000 miles",
+                    "value": "50000",
+                    "count": 10,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "60,000 miles",
+                    "value": "60000",
+                    "count": 21,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "70,000 miles",
+                    "value": "70000",
+                    "count": 35,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "80,000 miles",
+                    "value": "80000",
+                    "count": 38,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "90,000 miles",
+                    "value": "90000",
+                    "count": 46,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "100,000 miles",
+                    "value": "100000",
+                    "count": 53,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "125,000 miles",
+                    "value": "125000",
+                    "count": 56,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "150,000 miles",
+                    "value": "150000",
+                    "count": 58,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "200,000 miles",
+                    "value": "200000",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "model",
+            "filters": [
+              {
+                "filter": "model",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "ni_only",
+            "filters": [
+              {
+                "filter": "ni_only",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "part_exchange_available",
+            "filters": [
+              {
+                "filter": "part_exchange_available",
+                "options": [
+                  {
+                    "label": "Only show part exchange available cars",
+                    "value": "on",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": true,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "price",
+            "filters": [
+              {
+                "filter": "min_price",
+                "options": [
+                  {
+                    "label": "£0",
+                    "value": "0",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£2,000",
+                    "value": "2000",
+                    "count": 59,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£2,500",
+                    "value": "2500",
+                    "count": 58,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£3,000",
+                    "value": "3000",
+                    "count": 57,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£3,500",
+                    "value": "3500",
+                    "count": 56,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£4,000",
+                    "value": "4000",
+                    "count": 55,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£4,500",
+                    "value": "4500",
+                    "count": 54,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£5,000",
+                    "value": "5000",
+                    "count": 53,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£5,500",
+                    "value": "5500",
+                    "count": 49,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£6,000",
+                    "value": "6000",
+                    "count": 46,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£6,500",
+                    "value": "6500",
+                    "count": 43,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£7,500",
+                    "value": "7500",
+                    "count": 32,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£8,000",
+                    "value": "8000",
+                    "count": 30,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£8,500",
+                    "value": "8500",
+                    "count": 23,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£9,000",
+                    "value": "9000",
+                    "count": 20,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£9,500",
+                    "value": "9500",
+                    "count": 19,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£10,000",
+                    "value": "10000",
+                    "count": 18,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£11,000",
+                    "value": "11000",
+                    "count": 17,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£12,000",
+                    "value": "12000",
+                    "count": 16,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£13,000",
+                    "value": "13000",
+                    "count": 14,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£15,000",
+                    "value": "15000",
+                    "count": 12,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£16,000",
+                    "value": "16000",
+                    "count": 11,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£18,000",
+                    "value": "18000",
+                    "count": 10,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£19,000",
+                    "value": "19000",
+                    "count": 8,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£30,000",
+                    "value": "30000",
+                    "count": 7,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£35,000",
+                    "value": "35000",
+                    "count": 5,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£40,000",
+                    "value": "40000",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£45,000",
+                    "value": "45000",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              },
+              {
+                "filter": "max_price",
+                "options": [
+                  {
+                    "label": "£500",
+                    "value": "500",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£2,500",
+                    "value": "2500",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£3,000",
+                    "value": "3000",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£3,500",
+                    "value": "3500",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£4,000",
+                    "value": "4000",
+                    "count": 5,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£4,500",
+                    "value": "4500",
+                    "count": 6,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£5,000",
+                    "value": "5000",
+                    "count": 7,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£5,500",
+                    "value": "5500",
+                    "count": 11,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£6,000",
+                    "value": "6000",
+                    "count": 14,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£6,500",
+                    "value": "6500",
+                    "count": 17,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£7,000",
+                    "value": "7000",
+                    "count": 28,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£8,000",
+                    "value": "8000",
+                    "count": 30,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£8,500",
+                    "value": "8500",
+                    "count": 37,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£9,000",
+                    "value": "9000",
+                    "count": 40,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£9,500",
+                    "value": "9500",
+                    "count": 41,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£10,000",
+                    "value": "10000",
+                    "count": 42,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£11,000",
+                    "value": "11000",
+                    "count": 43,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£12,000",
+                    "value": "12000",
+                    "count": 44,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£13,000",
+                    "value": "13000",
+                    "count": 46,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£14,000",
+                    "value": "14000",
+                    "count": 48,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£16,000",
+                    "value": "16000",
+                    "count": 49,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£17,000",
+                    "value": "17000",
+                    "count": 50,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£19,000",
+                    "value": "19000",
+                    "count": 52,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£20,000",
+                    "value": "20000",
+                    "count": 53,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£35,000",
+                    "value": "35000",
+                    "count": 55,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£40,000",
+                    "value": "40000",
+                    "count": 58,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£45,000",
+                    "value": "45000",
+                    "count": 59,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "£50,000",
+                    "value": "50000",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "seats_values",
+            "filters": [
+              {
+                "filter": "seats_values",
+                "options": [
+                  {
+                    "label": "4 seats",
+                    "value": "4",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "5 seats",
+                    "value": "5",
+                    "count": 54,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "7 seats",
+                    "value": "7",
+                    "count": 2,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "seller_type",
+            "filters": [
+              {
+                "filter": "seller_type",
+                "options": [
+                  {
+                    "label": "Trade sellers",
+                    "value": "trade",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": true,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "style",
+            "filters": [
+              {
+                "filter": "style",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "sub_style",
+            "filters": [
+              {
+                "filter": "sub_style",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "transmission",
+            "filters": [
+              {
+                "filter": "transmission",
+                "options": [
+                  {
+                    "label": "Automatic",
+                    "value": "Automatic",
+                    "count": 26,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Manual",
+                    "value": "Manual",
+                    "count": 34,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "ulez_compliant",
+            "filters": [
+              {
+                "filter": "ulez_compliant",
+                "options": [
+                  {
+                    "label": "Only show ULEZ compliant cars",
+                    "value": "true",
+                    "count": 56,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "with_digital_retailing",
+            "filters": [
+              {
+                "filter": "with_digital_retailing",
+                "options": [
+                  {
+                    "label": "Reserve online with the option to finance or part exchange",
+                    "value": "true",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": true,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "with_manufacturer_rrp_saving",
+            "filters": [
+              {
+                "filter": "with_manufacturer_rrp_saving",
+                "options": [
+                  {
+                    "label": "true",
+                    "value": "true",
+                    "count": 0,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "year_manufactured",
+            "filters": [
+              {
+                "filter": "min_year_manufactured",
+                "options": [
+                  {
+                    "label": "2020",
+                    "value": "2020",
+                    "count": 4,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2019",
+                    "value": "2019",
+                    "count": 5,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2018",
+                    "value": "2018",
+                    "count": 12,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2017",
+                    "value": "2017",
+                    "count": 19,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2016",
+                    "value": "2016",
+                    "count": 32,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2015",
+                    "value": "2015",
+                    "count": 36,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2014",
+                    "value": "2014",
+                    "count": 42,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2013",
+                    "value": "2013",
+                    "count": 49,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2012",
+                    "value": "2012",
+                    "count": 52,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2011",
+                    "value": "2011",
+                    "count": 53,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2010",
+                    "value": "2010",
+                    "count": 57,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2009",
+                    "value": "2009",
+                    "count": 59,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2007",
+                    "value": "2007",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              },
+              {
+                "filter": "max_year_manufactured",
+                "options": [
+                  {
+                    "label": "2020",
+                    "value": "2020",
+                    "count": 60,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2019",
+                    "value": "2019",
+                    "count": 56,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2018",
+                    "value": "2018",
+                    "count": 55,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2017",
+                    "value": "2017",
+                    "count": 48,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2016",
+                    "value": "2016",
+                    "count": 41,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2015",
+                    "value": "2015",
+                    "count": 28,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2014",
+                    "value": "2014",
+                    "count": 24,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2013",
+                    "value": "2013",
+                    "count": 18,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2012",
+                    "value": "2012",
+                    "count": 11,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2011",
+                    "value": "2011",
+                    "count": 8,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2010",
+                    "value": "2010",
+                    "count": 7,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2009",
+                    "value": "2009",
+                    "count": 3,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "2007",
+                    "value": "2007",
+                    "count": 1,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "keywords",
+            "filters": [
+              {
+                "filter": "keywords",
+                "options": [],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "lat_long",
+            "filters": [
+              {
+                "filter": "lat_long",
+                "options": [
+                  {
+                    "label": "51.508288984,-0.7355127471",
+                    "value": "51.508288984,-0.7355127471",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [
+                  "51.508288984,-0.7355127471"
+                ],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "lease_in_stock",
+            "filters": [
+              {
+                "filter": "lease_in_stock",
+                "options": [
+                  {
+                    "label": "true",
+                    "value": "true",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "false",
+                    "value": "false",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "lease_product_type",
+            "filters": [
+              {
+                "filter": "lease_product_type",
+                "options": [
+                  {
+                    "label": "Personal",
+                    "value": "personal",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Business",
+                    "value": "business",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "postcode",
+            "filters": [
+              {
+                "filter": "postcode",
+                "options": [
+                  {
+                    "label": "SL6 4BY",
+                    "value": "SL6 4BY",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [
+                  "SL6 4BY"
+                ],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          },
+          {
+            "facet": "price_search_type",
+            "filters": [
+              {
+                "filter": "price_search_type",
+                "options": [
+                  {
+                    "label": "Pay in full",
+                    "value": "total",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  },
+                  {
+                    "label": "Pay monthly",
+                    "value": "monthly",
+                    "count": null,
+                    "description": null,
+                    "__typename": "Option"
+                  }
+                ],
+                "selected": [
+                  "total"
+                ],
+                "isOnlySelected": false,
+                "sections": [],
+                "__typename": "Filter"
+              }
+            ],
+            "__typename": "Facet"
+          }
+        ],
+        "facetGroups": [
+          {
+            "facetGroupName": "acceleration",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Acceleration (0-62mph)",
+            "helpText": null,
+            "clearButtonLabel": "Clear accelerations",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "battery_range",
+            "status": "EMPTY",
+            "selectedValuesSummary": null,
+            "title": "Battery range",
+            "helpText": [
+              "This is roughly how far the car can drive on a single full charge. As an example, a journey from Manchester to London is roughly 200 miles."
+            ],
+            "clearButtonLabel": "Clear battery ranges",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "body_type",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Body type",
+            "helpText": null,
+            "clearButtonLabel": "Clear body types",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "boot_space",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Boot space",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "co2_emissions",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "CO2 emissions",
+            "helpText": [
+              "This measures how many grams of carbon dioxide (CO2) a car emits for every kilometre (km) travelled."
+            ],
+            "clearButtonLabel": "Clear co2 emissions",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "category_tag",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "I'm looking for",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "charging_time",
+            "status": "EMPTY",
+            "selectedValuesSummary": null,
+            "title": "Charging time",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "colour",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Colour",
+            "helpText": null,
+            "clearButtonLabel": "Clear colours",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "digital_retailing",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Reserve with Autotrader",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "distance",
+            "status": "ENABLED",
+            "selectedValuesSummary": "SL6 4BY, National",
+            "title": "Distance from you",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "doors",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Doors",
+            "helpText": null,
+            "clearButtonLabel": "Clear doors",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "drive_type",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Drive type",
+            "helpText": null,
+            "clearButtonLabel": "Clear drive types",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "engine_power",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Engine power",
+            "helpText": [
+              "BHP stands for Brake Horsepower. Vehicles with higher BHP are more powerful, and typically have faster acceleration."
+            ],
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "engine_size",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Engine size",
+            "helpText": [
+              "Engine size is measured in litres (L). Smaller engines are usually found in smaller vehicles, while larger engines are found in bigger, heavier vehicles."
+            ],
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "fuel_consumption",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Fuel consumption",
+            "helpText": [
+              "This is how many miles the car will travel per gallon of fuel. Cars with a higher MPG are more fuel efficient and cheaper to run.",
+              "Tip: 1 gallon is approximately 4.5 litres."
+            ],
+            "clearButtonLabel": "Clear fuel consumptions",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "fuel_type",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Fuel type",
+            "helpText": null,
+            "clearButtonLabel": "Clear fuel types",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "gearbox",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Gearbox",
+            "helpText": null,
+            "clearButtonLabel": "Clear gearboxes",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "insurance_group",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Insurance group",
+            "helpText": [
+              "Insurance companies group cars depending on size, value and repair cost. Lower group numbers mean lower insurance costs."
+            ],
+            "clearButtonLabel": "Clear insurance groups",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "keyword_search",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Keyword search",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "lease_price_and_terms",
+            "status": "EMPTY",
+            "selectedValuesSummary": null,
+            "title": "Price and terms",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "make_and_model",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Make and model",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "mileage",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Mileage",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "monthly_price",
+            "status": "EMPTY",
+            "selectedValuesSummary": null,
+            "title": "Price",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "price",
+            "status": "ENABLED",
+            "selectedValuesSummary": "Pay in full",
+            "title": "Price",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "seats",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Seats",
+            "helpText": null,
+            "clearButtonLabel": "Clear seats",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "seller_type",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Seller type",
+            "helpText": [
+              "Based on your other filter selections, there are no cars in your results that are being sold by private sellers.",
+              "Private sellers are people selling a vehicle that is registered to themselves. Trade sellers are dealerships or independent traders who sell vehicles as a business."
+            ],
+            "clearButtonLabel": "Clear seller types",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "tax_per_year",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Tax per year",
+            "helpText": null,
+            "clearButtonLabel": "Clear tax per years",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "previously_written_off",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Previously written off",
+            "helpText": [
+              "Based on your other filter selections there are no cars in your results that have been previously written off by an insurer."
+            ],
+            "clearButtonLabel": "Clear previously written offs",
+            "__typename": "FacetGroup"
+          },
+          {
+            "facetGroupName": "year",
+            "status": "ENABLED",
+            "selectedValuesSummary": null,
+            "title": "Year",
+            "helpText": null,
+            "clearButtonLabel": null,
+            "__typename": "FacetGroup"
+          }
+        ],
+        "filterPills": [],
+        "suggestedFacets": [
+          {
+            "title": "Make and model",
+            "facetGroupName": "make_and_model",
+            "__typename": "SuggestedFacet"
+          },
+          {
+            "title": "Price",
+            "facetGroupName": "price",
+            "__typename": "SuggestedFacet"
+          },
+          {
+            "title": "Year",
+            "facetGroupName": "year",
+            "__typename": "SuggestedFacet"
+          },
+          {
+            "title": "Mileage",
+            "facetGroupName": "mileage",
+            "__typename": "SuggestedFacet"
+          },
+          {
+            "title": "Gearbox",
+            "facetGroupName": "gearbox",
+            "__typename": "SuggestedFacet"
+          },
+          {
+            "title": "Body type",
+            "facetGroupName": "body_type",
+            "__typename": "SuggestedFacet"
+          }
+        ],
+        "page": {
+          "number": 1,
+          "count": 1,
+          "results": {
+            "count": 60,
+            "__typename": "SearchResultsPageResults"
+          },
+          "__typename": "SearchResultsPage"
+        },
+        "finance": {
+          "hpGuideLink": "/content/guides/buying-a-car-using-hire-purchase-hp",
+          "pcpGuideLink": "/content/guides/buying-a-car-using-a-personal-contract-plan-pcp",
+          "__typename": "Finance"
+        },
+        "__typename": "SearchResults"
+      }
+    }
+  }
+]

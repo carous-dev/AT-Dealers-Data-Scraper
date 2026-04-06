@@ -1,12 +1,14 @@
 # 🔥 CLI runner (calls scraper.main)
+import asyncio
 from scraper.main import run_scraper
 import os
 import subprocess
 import signal
 import sys
 from dotenv import load_dotenv
+import logging
 
-if __name__ == '__main__':
+async def main():
     # Load environment variables from .env file
     load_dotenv()
 
@@ -36,5 +38,13 @@ if __name__ == '__main__':
         sys.exit(0)
 
     signal.signal(signal.SIGINT, exit_gracefully)
-    # Run the scraper
-    run_scraper()
+    try:
+        # Run the scraper
+        await run_scraper()
+    except Exception as e:
+        logging.error(f"An error occurred: {e}")
+    finally:
+        chrome_process.terminate()
+        
+if __name__ == '__main__':
+    asyncio.run(main())

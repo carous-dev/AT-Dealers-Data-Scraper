@@ -1,0 +1,593 @@
+{
+  "id": "202503049716650",
+  "time": "2025-10-24T21:58:50.718087+00:00",
+  "type": "STOCK_UPDATE",
+  "clientId": "10043473",
+  "stockEventSource": "AT_CONNECT",
+  "target_api": "https://bespoke.carous.co.uk/cargenie/wp-json/carous/v1/sync",
+  "username": "Car Genie",
+  "data": {
+    "vehicle": {
+      "ownershipCondition": "Used",
+      "registration": "B****NL",
+      "vin": "WBALVHUT2BW32079",
+      "engineNumber": null,
+      "make": "Vauxhall",
+      "model": "Mokka X",
+      "generation": "SUV (2016 - 2019)",
+      "derivative": "1.6i Design Nav Euro 6 (s/s) 5dr",
+      "derivativeId": null,
+      "vehicleType": "Car",
+      "trim": "Design Nav",
+      "bodyType": "SUV",
+      "fuelType": "Petrol",
+      "cabType": null,
+      "transmissionType": "Manual",
+      "wheelbaseType": "STD",
+      "roofHeightType": null,
+      "drivetrain": "Front Wheel Drive",
+      "seats": 5,
+      "doors": 5,
+      "cylinders": 4,
+      "valves": 16,
+      "engineTorqueNM": 155,
+      "co2EmissionGPKM": null,
+      "topSpeedMPH": 106,
+      "zeroToSixtyMPHSeconds": 11.8,
+      "zeroToOneHundredKMPHSeconds": null,
+      "badgeEngineSizeLitres": 1.6,
+      "badgeEngineSizeCC": null,
+      "engineCapacityCC": 1598,
+      "enginePowerBHP": 113,
+      "enginePowerPS": null,
+      "fuelCapacityLitres": null,
+      "emissionClass": "Euro 6",
+      "owners": null,
+      "yearOfManufacture": 2017,
+      "fuelEconomyNEDCExtraUrbanMPG": null,
+      "fuelEconomyNEDCUrbanMPG": null,
+      "fuelEconomyNEDCCombinedMPG": 42.2,
+      "fuelEconomyWLTPLowMPG": null,
+      "fuelEconomyWLTPMediumMPG": null,
+      "fuelEconomyWLTPHighMPG": null,
+      "fuelEconomyWLTPExtraHighMPG": null,
+      "fuelEconomyWLTPCombinedMPG": null,
+      "bootSpaceSeatsUpLitres": null,
+      "bootSpaceSeatsDownLitres": null,
+      "insuranceGroup": null,
+      "insuranceSecurityCode": null,
+      "firstRegistrationDate": null,
+      "colour": "White",
+      "style": null,
+      "subStyle": null,
+      "lengthMM": null,
+      "heightMM": null,
+      "widthMM": null,
+      "wheelbaseMM": null,
+      "payloadLengthMM": null,
+      "payloadWidthMM": null,
+      "payloadHeightMM": null,
+      "payloadWeightKG": null,
+      "minimumKerbWeightKG": null,
+      "grossVehicleWeightKG": null,
+      "batteryRangeMiles": null,
+      "batteryCapacityKWH": null,
+      "batteryUsableCapacityKWH": null,
+      "fuelDelivery": null,
+      "gears": null,
+      "startStop": null,
+      "engineTorqueLBFT": null,
+      "grossCombinedWeightKG": null,
+      "grossTrainWeightKG": null,
+      "boreMM": null,
+      "strokeMM": null,
+      "cylinderArrangement": null,
+      "engineMake": null,
+      "valveGear": null,
+      "axles": null,
+      "countryOfOrigin": null,
+      "driveType": null,
+      "payloadVolumeCubicMetres": null,
+      "rde2Compliant": null,
+      "vehicleExciseDutyWithoutSupplementGBP": null,
+      "sector": null,
+      "lastServiceOdometerReadingMiles": 79000,
+      "oem": {
+        "make": "Vauxhall",
+        "model": "Mokka X",
+        "derivative": null,
+        "bodyType": "SUV",
+        "transmissionType": "Manual",
+        "drivetrain": "Front Wheel Drive",
+        "wheelbaseType": "STD",
+        "roofHeightType": null,
+        "engineType": null,
+        "engineTechnology": null,
+        "engineMarketing": null,
+        "editionDescription": null,
+        "colour": null
+      },
+      "manufacturerWarrantyCorrosionDurationYears": null,
+      "manufacturerWarrantyPaintworkDurationYears": null,
+      "manufacturerWarrantyStandardDurationYears": null,
+      "manufacturerWarrantyStandardDistanceMiles": null,
+      "manufacturerWarrantyBatteryDurationYears": null,
+      "manufacturerWarrantyBatteryDistanceMiles": null
+    },
+    "advertiser": {
+      "advertiserId": "10043473",
+      "name": "Car Genie",
+      "segment": null,
+      "website": "https://www.cargeniebuckinghamshire.co.uk",
+      "phone": "(07441) 945621",
+      "location": {
+        "addressLineOne": "Green Acres, Oakley Green Road",
+        "town": "WINDSOR",
+        "county": "BERKSHIRE",
+        "region": null,
+        "postCode": "SL4 4QF",
+        "latitude": 51.4772088,
+        "longitude": -0.6821572
+      },
+      "advertStrapline": null
+    },
+    "adverts": {
+      "forecourtPrice": {
+        "amountGBP": 5495.0
+      },
+      "soldPrice": {
+        "amountGBP": null
+      },
+      "forecourtPriceVatStatus": null,
+      "vatScheme": null,
+      "dueDate": null,
+      "manufacturerApproved": false,
+      "twelveMonthsMot": false,
+      "motInsurance": null,
+      "reservationStatus": "ELIGIBLE",
+      "reservationDealId": null,
+      "buyerPostcode": null,
+      "retailAdverts": {
+        "priceOnApplication": false,
+        "suppliedPrice": {
+          "amountGBP": 5495.0,
+          "amountGBX": 549500.0
+        },
+        "totalPrice": {
+          "amountGBP": 5495.0
+        },
+        "adminFee": {
+          "amountGBP": null
+        },
+        "adminFeeOverride": {
+          "amountGBP": null
+        },
+        "manufacturerRRP": {
+          "amountGBP": null
+        },
+        "vatStatus": null,
+        "attentionGrabber": "SOLD",
+        "description": "FULL SERVICE HISTORY + 2 OWNERS FROM NEW + HPI CLEAR + ULEZ COMPLIANT + LOW MILEAGE + CHEAP INSURANCE GROUP AND ROAD TAX + 2 KEYS + HIGH SPEC MODEL + NAVIGATION SYSTEM + BLUETOOTH + AUX PORT + ALLOYS + GOOD CONDITION INTERIOR AND EXTERIOR + MUCH MORE.",
+        "description2": null,
+        "priceIndicatorRating": "LOWER PRICE",
+        "autotraderAdvert": {
+          "status": "PUBLISHED"
+        },
+        "advertiserAdvert": {
+          "status": "PUBLISHED"
+        },
+        "locatorAdvert": {
+          "status": "NOT_PUBLISHED"
+        },
+        "exportAdvert": {
+          "status": "NOT_PUBLISHED"
+        },
+        "profileAdvert": {
+          "status": "NOT_PUBLISHED"
+        },
+        "displayOptions": {
+          "excludePreviousOwners": false,
+          "excludeStrapline": false,
+          "excludeMot": false,
+          "excludeWarranty": false,
+          "excludeInteriorDetails": false,
+          "excludeTyreCondition": false,
+          "excludeBodyCondition": false,
+          "digitalRetailingEnabled": true
+        }
+      },
+      "tradeAdverts": {
+        "dealerAuctionAdvert": {
+          "status": "NOT_PUBLISHED"
+        }
+      }
+    },
+    "metadata": {
+      "stockId": "202503049716650",
+      "searchId": "202503049716650",
+      "externalStockId": null,
+      "externalStockReference": null,
+      "lastUpdated": null,
+      "lastUpdatedByAdvertiser": null,
+      "versionNumber": 1,
+      "lifecycleState": "FORECOURT",
+      "dateOnForecourt": null
+    },
+    "features": [
+      {
+        "name": null,
+        "type": "Standard",
+        "standardName": null,
+        "category": "Audio and Communications",
+        "rarityRating": null,
+        "valueRating": null
+      },
+      {
+        "name": null,
+        "type": "Standard",
+        "standardName": null,
+        "category": "Drivers Assistance",
+        "rarityRating": null,
+        "valueRating": null
+      },
+      {
+        "name": null,
+        "type": "Standard",
+        "standardName": null,
+        "category": "Exterior",
+        "rarityRating": null,
+        "valueRating": null
+      },
+      {
+        "name": null,
+        "type": "Standard",
+        "standardName": null,
+        "category": "Illumination",
+        "rarityRating": null,
+        "valueRating": null
+      },
+      {
+        "name": null,
+        "type": "Standard",
+        "standardName": null,
+        "category": "Interior",
+        "rarityRating": null,
+        "valueRating": null
+      },
+      {
+        "name": null,
+        "type": "Standard",
+        "standardName": null,
+        "category": "Performance",
+        "rarityRating": null,
+        "valueRating": null
+      },
+      {
+        "name": null,
+        "type": "Standard",
+        "standardName": null,
+        "category": "Safety and Security",
+        "rarityRating": null,
+        "valueRating": null
+      }
+    ],
+    "highlights": [],
+    "media": {
+      "images": [
+        {
+          "imageId": "4f3b77833680f9bd604403abc465689d",
+          "href": "https://m.atcdn.co.uk/a/media//2a4e7d764fbc42d7a6fa61e3c0cbaa7b.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "29fd89579ebc244dc1f1940687870018",
+          "href": "https://m.atcdn.co.uk/a/media//0bf096a5db354b8b9833f0c050c80443.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "d7714a12c26963f65961fcb4cfb4e595",
+          "href": "https://m.atcdn.co.uk/a/media//d3b56541481f45da945d0fb00a0e5886.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "1c97c4f19cb4d8c75baede87345a9f42",
+          "href": "https://m.atcdn.co.uk/a/media//beba191cf09c4b93a639f41068c069e5.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "c48296d68551c2684f7b0d55990b9d91",
+          "href": "https://m.atcdn.co.uk/a/media//b3ddc1e1209d49eb81971ca99bdc0a90.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "ba4b43d7483d847fcc26f5a47f5bb881",
+          "href": "https://m.atcdn.co.uk/a/media//c19bec184869406aa459031746d8c472.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "47724c54147d8832188807f48ce3bfe4",
+          "href": "https://m.atcdn.co.uk/a/media//05bd29d7729542ad9d105e21c7c35479.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "01f1a76a75e28bd6c11876416431c676",
+          "href": "https://m.atcdn.co.uk/a/media//5017828bb3f34fe2b835bd5a33d42753.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "11e1c12ab91110498773588ed3154bd4",
+          "href": "https://m.atcdn.co.uk/a/media//42503930a8834dfdbd7366d12849f515.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "08130e54d427dae61d90a18e67de61d2",
+          "href": "https://m.atcdn.co.uk/a/media//233eca6520da43e2961d3725aeccd452.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "939b84c61a11fdd9863cb35f8e342302",
+          "href": "https://m.atcdn.co.uk/a/media//1a6f3db71bb34d5392796d943dcab8c5.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "1147660ec2a8c485a2c600a964dd19f0",
+          "href": "https://m.atcdn.co.uk/a/media//8b6c65bfebe442afa4fe36f53cf7f7a3.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "8bae1152b752ffccfe9f719c314271fb",
+          "href": "https://m.atcdn.co.uk/a/media//df201ad14e01407d9fc941b2e7f3cf0d.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "def88a2391e7504614b4eeb979ec8c3a",
+          "href": "https://m.atcdn.co.uk/a/media//7bfee94f183f4b6baffb02b0a6984c09.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "bab0d120e320384c87dc0ac11a3649b9",
+          "href": "https://m.atcdn.co.uk/a/media//3692d6008b83466b9d96b34187871940.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "1eaadfa46eb26a90087edbe0471c2e2d",
+          "href": "https://m.atcdn.co.uk/a/media//14501fe6aeaa4820be21a2c5b2956b64.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "46e8210025a5f91198765967a86eba29",
+          "href": "https://m.atcdn.co.uk/a/media//a9acf19d1ea647dea8f80cfdf9df1ce8.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "fc8d80ee622ff9de0005fa336b288c1b",
+          "href": "https://m.atcdn.co.uk/a/media//0ccd436a5acb478faeafbe07632a08f3.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "04a3ffa6676cef705a39a412271d9f70",
+          "href": "https://m.atcdn.co.uk/a/media//02442cfdcc1c4415888507db1e66a54b.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "81f00d9fe94c7c03f6e571920178f9d3",
+          "href": "https://m.atcdn.co.uk/a/media//98923e0799704ed3b97103be7f44a52a.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "b6a65b468f641e2f403c2518f1130f30",
+          "href": "https://m.atcdn.co.uk/a/media//930aea5eeb1b4a8290d84096259a9b1a.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "2e3d8b4503764fdfadbd493ec1c83c7e",
+          "href": "https://m.atcdn.co.uk/a/media//f844b681d73a4e0cb294426c84946ee9.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        },
+        {
+          "imageId": "e9f8cdc64a0c6fde2fb39008d76cd12e",
+          "href": "https://m.atcdn.co.uk/a/media//3cc0de093b424cac9f25109d740d3e1d.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "c9a4dba2629c9c00570d74ba6173a2b0",
+          "href": "https://m.atcdn.co.uk/a/media//9598c92837914cf19bc1f83ac6618e37.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "881cba0e53eedde9b43a790861e66433",
+          "href": "https://m.atcdn.co.uk/a/media//93003833c2044f3f91fedf0f463fa073.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Exterior"
+            }
+          ]
+        },
+        {
+          "imageId": "40c0dc83a9b030b309ee617316bc738c",
+          "href": "https://m.atcdn.co.uk/a/media//74c5428db97f493699378fcc4d8363a4.jpg",
+          "source": "FEED",
+          "classificationTags": [
+            {
+              "label": null,
+              "category": "Interior"
+            }
+          ]
+        }
+      ],
+      "video": {
+        "href": null
+      },
+      "spin": {
+        "href": null
+      }
+    },
+    "history": {
+      "scrapped": false,
+      "stolen": false,
+      "imported": false,
+      "exported": false,
+      "previousOwners": null
+    },
+    "check": {
+      "insuranceWriteoffCategory": null,
+      "scrapped": false,
+      "stolen": false,
+      "imported": false,
+      "exported": false,
+      "privateFinance": false,
+      "tradeFinance": false,
+      "highRisk": false,
+      "mileageDiscrepancy": false,
+      "colourChanged": false,
+      "registrationChanged": false,
+      "previousOwners": null
+    }
+  }
+}
